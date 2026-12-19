@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Patient Registration</title>
+</head>
+<body>
+
+<h2>Hospital Patient Registration</h2>
+
+<form action="RegisterServlet" method="post">
+
+Patient Name:
+<input type="text" name="patientName" required>
+<br><br>
+
+Patient ID:
+<input type="text" name="patientId" required>
+<br><br>
+
+Email:
+<input type="email" name="email" required>
+<br><br>
+
+Age:
+<input type="number" name="age" min="1" max="120" required>
+<br><br>
+
+Ward:
+<select name="ward" required>
+    <option value="">Select Ward</option>
+    <option>General Ward</option>
+    <option>ICU</option>
+    <option>Emergency</option>
+    <option>Maternity Ward</option>
+    <option>Children Ward</option>
+</select>
+<br><br>
+
+Gender:
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+<br><br>
+
+Symptoms:
+<input type="checkbox" name="symptoms" value="Fever"> Fever
+<input type="checkbox" name="symptoms" value="Headache"> Headache
+<input type="checkbox" name="symptoms" value="Cough"> Cough
+<input type="checkbox" name="symptoms" value="Body Pain"> Body Pain
+<br><br>
+
+Additional Notes:
+<br>
+<textarea name="notes" rows="4" cols="35"></textarea>
+<br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
